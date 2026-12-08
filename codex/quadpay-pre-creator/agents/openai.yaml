@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quadpay PRE Creator"
+  short_description: "Create PRE Jira tickets from sprint scope"
+  default_prompt: "Use $quadpay-pre-creator to create or update a Production Release Enablement Jira ticket from a team sprint."

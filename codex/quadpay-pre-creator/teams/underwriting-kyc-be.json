@@ -1,0 +1,56 @@
+{
+  "team_id": "underwriting-kyc-be",
+  "team_display_name": "Underwriting KYC BE",
+
+  "sprint": {
+    "project_key": "DQ",
+    "name_pattern": "FY{fy}_Underwriting_S{n}",
+    "duration_weeks": 2,
+    "start_day": "Wednesday",
+    "end_day": "Thursday"
+  },
+
+  "pre": {
+    "project_key": "PRE",
+    "issue_type": "Release Exception Request",
+    "summary_pattern": "Underwriting BE KYC Sprint {n} BAU work",
+    "duplicate_check_jql": "project = PRE AND summary ~ \"Underwriting BE KYC Sprint {n}\" AND issuetype = \"Release Exception Request\"",
+    "previous_pre_jql": "project = PRE AND summary ~ \"Underwriting BE KYC Sprint\" AND issuetype = \"Release Exception Request\" ORDER BY created DESC"
+  },
+
+  "fields": {
+    "assignee_account_id": "5f4d117f9a013100412f8096",
+    "change_area": { "id": "11735" },
+    "change_criticality": { "id": "11084" },
+    "dynatrace_dashboard": "https://iec67099.apps.dynatrace.com/ui/apps/dynatrace.dashboards/dashboard/141b8684-a730-4e79-961f-516f6182da3b",
+    "dynatrace_note": "Same underwriting team dashboard used in prior PREs — new service-specific dashboards TBD as services are scaffolded"
+  },
+
+  "links": {
+    "work_item_link_type": "Polaris work item link",
+    "clone_link_type": "Cloners"
+  },
+
+  "auto_grouping": {
+    "description": "Prefix patterns used to auto-group sprint items into work areas for Initiative Description. Matched against issue summary. Order matters — first match wins.",
+    "patterns": [
+      { "area": "EFA Service", "matches": ["[EFA", "EFA Service", "service-efa", "EFA decline"] },
+      { "area": "CRM Orchestrator", "matches": ["[CRM", "CRM orchestrator", "Kustomer"] },
+      { "area": "Databricks Mock Provider", "matches": ["Databricks Mock", "[Databricks Mock"] },
+      { "area": "Decision Engine Projections", "matches": ["Projections", "ProjectionFlushDelay", "Spin down legacy"] },
+      { "area": "Decision Engine", "matches": ["DE ", "Decision-Engine", "spending-limits", "merchant projection"] },
+      { "area": "PayInZ / Eligibility", "matches": ["PayInZ", "eligibility", "SpendingPower"] },
+      { "area": "Risk Model Tiers", "matches": ["RiskModelTiers", "RiskModel"] },
+      { "area": "Compliance", "matches": ["[Compliance", "compliance-", "TILA", "AAN", "Optimizely"] },
+      { "area": "CX Updates", "matches": ["CX spreadsheet"] },
+      { "area": "Observability / Ops", "matches": ["Dynatrace", "Dashboard", "metrics", "alerting"] }
+    ]
+  },
+
+  "carryover_services": [
+    "Decision-Engine",
+    "Machine Learning Gateway",
+    "Socure",
+    "TU Mock (Non prod)"
+  ]
+}
