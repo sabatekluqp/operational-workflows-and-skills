@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Review"
+  short_description: "Compare requirements with current code"
+  default_prompt: "Use $requirements-review to compare these requirements and acceptance criteria with the current code."
